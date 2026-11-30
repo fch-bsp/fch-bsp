@@ -28,7 +28,7 @@ Atualmente estou construindo o Farol, o TableVision e o Oráculo.
 
 ## Projetos em destaque
 
-### [Farol](https://farol.bspprompt.com/)
+### [Farol](https://farolcloud.com.br/comercial/)
 
 Ferramenta de uso, custo e compliance de Claude no Amazon Bedrock, por pessoa, em um único painel, rodando dentro da conta AWS do próprio cliente.
 
